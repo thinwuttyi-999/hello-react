@@ -1,0 +1,2 @@
+# Node modules (do not track dependencies)
+node_modules/
